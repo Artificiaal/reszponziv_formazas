@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reszponzív formázás | Programozási nyelvek</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white">
+
+  <!-- ===== MENÜ ===== -->
+  <nav class="bg-blue-100 px-8 py-4 flex justify-between items-center">
+
+    <!-- Bal oldal -->
+    <div class="flex items-center gap-3">
+      <img src="code_logo.png" alt="Logo" class="h-8">
+      <span class="text-xl font-bold text-blue-900">CodeHub</span>
+    </div>
+
+    <!-- Jobb oldal -->
+    <ul class="flex gap-6">
+      <li class="px-4 py-2 rounded-lg hover:bg-blue-900 hover:text-white cursor-pointer transition">
+        Python
+      </li>
+      <li class="px-4 py-2 rounded-lg hover:bg-blue-900 hover:text-white cursor-pointer transition">
+        JavaScript
+      </li>
+      <li class="px-4 py-2 rounded-lg hover:bg-blue-900 hover:text-white cursor-pointer transition">
+        Java
+      </li>
+      <li class="px-4 py-2 rounded-lg hover:bg-blue-900 hover:text-white cursor-pointer transition">
+        C#
+      </li>
+    </ul>
+
+  </nav>
+
+  <!-- ===== TARTALMI RÉSZ ===== -->
+  <section class="p-10">
+
+    <!-- Címsor -->
+    <h1 class="text-3xl font-bold text-blue-900 mb-8">
+      Programozási nyelvek
+    </h1>
+
+    <!-- Kártyák -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      <!-- Python -->
+      <div class="bg-blue-100 p-6 rounded-xl shadow-md text-center hover:bg-blue-900 hover:text-white transition">
+        <img src="Python-logo-notext.svg.png" alt="Python" class="h-16 mx-auto mb-4">
+        <p class="text-lg font-semibold">Python</p>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="bg-blue-100 p-6 rounded-xl shadow-md text-center hover:bg-blue-900 hover:text-white transition">
+        <img src="images.png" alt="JavaScript" class="h-16 mx-auto mb-4">
+        <p class="text-lg font-semibold">JavaScript</p>
+      </div>
+
+      <!-- Java -->
+      <div class="bg-blue-100 p-6 rounded-xl shadow-md text-center hover:bg-blue-900 hover:text-white transition">
+        <img src="Java_programming_language_logo.svg.png" alt="Java" class="h-16 mx-auto mb-4">
+        <p class="text-lg font-semibold">Java</p>
+      </div>
+
+      <!-- C# -->
+      <div class="bg-blue-100 p-6 rounded-xl shadow-md text-center hover:bg-blue-900 hover:text-white transition">
+        <img src="Csharp_Logo.png" alt="C#" class="h-16 mx-auto mb-4">
+        <p class="text-lg font-semibold">C#</p>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
